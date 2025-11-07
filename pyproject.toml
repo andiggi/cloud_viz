@@ -1,0 +1,14 @@
+[project]
+name = "aws-arch-viz"
+version = "0.1.0"
+description = "Instant AWS architecture visualizer and security mapper."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["boto3", "networkx"]
+
+[project.scripts]
+aws-arch-viz = "aws_arch_viz.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"

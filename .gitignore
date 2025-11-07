@@ -1,0 +1,10 @@
+venv/*
+__pycache__/*
+diagrams/*
+dist/*
+*.egg-info/*
+aws_arch_viz/venv/*
+aws_arch_viz/__pycache__/*
+aws_arch_viz/diagrams/*
+aws_arch_viz/dist/*
+aws_arch_viz/*.egg-info/*
